@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Veil: Screen-Share Privacy Shield</title>
+<meta name="description" content="Privacy policy for the Veil Chrome extension. Page content is processed on your device and never sent anywhere.">
+<style>
+  :root {
+    --bg: #FFFFFF; --text: #18181B; --muted: #52525B; --faint: #71717A;
+    --border: #E4E4E7; --surface: #F7F7F9; --accent: #D9480F; --accent-soft: #FFF1EB;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0B0B0D; --text: #EDEDEF; --muted: #A1A1AA; --faint: #8A8A93;
+      --border: rgba(255,255,255,.09); --surface: #131316; --accent: #FF7A45; --accent-soft: rgba(255,122,69,.08);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 56px 24px 80px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 15px; margin-bottom: 36px; }
+  .brand svg { flex: none; }
+  h1 { font-size: 34px; line-height: 1.15; letter-spacing: -0.03em; margin: 0 0 8px; }
+  .meta { color: var(--faint); font-size: 14px; margin: 0 0 32px; }
+  h2 { font-size: 19px; letter-spacing: -0.015em; margin: 40px 0 10px; }
+  p, li { color: var(--muted); }
+  p { margin: 0 0 14px; }
+  ul { padding-left: 20px; margin: 0 0 14px; }
+  li { margin-bottom: 6px; }
+  strong { color: var(--text); font-weight: 600; }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  code { font: 13.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: var(--surface); border: 1px solid var(--border); padding: 1px 5px; border-radius: 5px; color: var(--text); }
+  .summary { background: var(--accent-soft); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin: 0 0 8px; }
+  .summary p { margin: 0 0 8px; color: var(--text); }
+  .summary ul { margin: 0; }
+  .table-wrap { overflow-x: auto; margin: 0 0 14px; border: 1px solid var(--border); border-radius: 10px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 560px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 14px; border-bottom: 1px solid var(--border); }
+  th { background: var(--surface); color: var(--text); font-weight: 600; font-size: 13.5px; }
+  td { color: var(--muted); }
+  tr:last-child td { border-bottom: 0; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--faint); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+
+  <div class="brand">
+    <svg width="26" height="26" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF5A36"/><stop offset="1" stop-color="#FFB020"/></linearGradient></defs><path d="M8 50 Q50 8 92 50 Q50 92 8 50 Z" fill="none" stroke="url(#g)" stroke-width="9" stroke-linejoin="round"/><rect x="24" y="44" width="52" height="12" rx="6" fill="url(#g)"/></svg>
+    Veil: Screen-Share Privacy Shield
+  </div>
+
+  <h1>Privacy Policy</h1>
+  <p class="meta">Effective date: November 30, 2026</p>
+
+  <div class="summary">
+    <p><strong>The short version</strong></p>
+    <ul>
+      <li>Veil reads web pages only to find and hide sensitive information, and it does this entirely on your device.</li>
+      <li>Page content is never sent to us or anyone else.</li>
+      <li>There's no account, no analytics, no tracking and no ads, and we never sell data.</li>
+      <li>The only network request Veil makes is to Gumroad, to check a Pro license key if you enter one.</li>
+    </ul>
+  </div>
+
+  <h2>Who we are</h2>
+  <p>Veil is a Chrome extension published by Aditya Naitan ("we", "us"). This policy explains what information the extension handles and why. Questions can go to the contact address at the end of this page.</p>
+
+  <h2>How Veil works with web pages</h2>
+  <p>When you turn on the Privacy Shield, Veil scans the text of the current tab to detect currency amounts, email addresses and phone numbers, then visually hides them. With Mock Data mode (Pro), detected currency amounts are swapped on screen for randomly generated placeholder numbers.</p>
+  <p><strong>All of this happens locally in your browser.</strong> Veil does not record, store, copy or transmit the content of the pages you visit. Detected values exist only in your browser's memory while the page is open, and the original text is restored when you turn the shield off.</p>
+
+  <h2>Information Veil stores</h2>
+  <p>Veil uses Chrome's built-in extension storage to remember your choices. We cannot access this data.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Data</th><th>Where it is kept</th><th>Purpose</th></tr></thead>
+      <tbody>
+        <tr><td>Settings: which patterns to blur, Mock Data on or off</td><td>On your device (<code>chrome.storage.local</code>)</td><td>Remember your preferences</td></tr>
+        <tr><td>Elements you chose to blur: CSS selectors, grouped by website domain</td><td>On your device (<code>chrome.storage.local</code>)</td><td>Re-apply your custom blurs on that site</td></tr>
+        <tr><td>Whether the shield is on for each open tab</td><td>In browser memory for the session (<code>chrome.storage.session</code>); cleared when the tab or browser closes</td><td>Keep the shield on as you navigate within a tab</td></tr>
+        <tr><td>Pro license: your license key, the purchase email Gumroad returns, Pro status and the last check time</td><td><code>chrome.storage.sync</code>, which Chrome may sync across browsers signed in to your Google account if Chrome sync is on</td><td>Keep Pro unlocked on your devices</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The list of domains where you've picked elements to blur reflects sites you used Veil on. It never leaves your device, and you can clear it for any site with <strong>Reset site</strong> in the popup.</p>
+
+  <h2>License verification (Gumroad)</h2>
+  <p>Veil Pro is sold through <a href="https://gumroad.com" rel="noopener">Gumroad</a>. When you activate a license, and about once a day afterwards, Veil sends a request to Gumroad's license API (<code>api.gumroad.com</code>) containing <strong>only your license key and our product ID</strong>. Gumroad replies with whether the license is valid and with details of the purchase, such as the purchase email and any refund or cancellation. Veil keeps only the purchase email and the license status, as listed above.</p>
+  <p>No page content, browsing history or other personal data is included in this request. Your purchase itself, including payment details, is handled by Gumroad under <a href="https://gumroad.com/privacy" rel="noopener">Gumroad's privacy policy</a>. We never see your card details.</p>
+  <p>If you never enter a license key, Veil makes no network requests at all.</p>
+
+  <h2>What we don't do</h2>
+  <ul>
+    <li>We don't collect analytics, telemetry, crash reports or usage statistics.</li>
+    <li>We don't use cookies, advertising or third-party trackers.</li>
+    <li>We don't sell, rent or share your data with anyone.</li>
+    <li>We don't use your data for creditworthiness, lending or any purpose unrelated to Veil's single purpose of hiding sensitive information on your screen.</li>
+    <li>We don't load or run code from remote servers. All of the extension's code ships with the extension.</li>
+  </ul>
+  <p>Our use of information received through Chrome extension APIs follows the <a href="https://developer.chrome.com/docs/webstore/program-policies/" rel="noopener">Chrome Web Store User Data Policy</a>, including its Limited Use requirements.</p>
+
+  <h2>Why Veil asks for its permissions</h2>
+  <ul>
+    <li><strong>Access to all websites:</strong> you may share any site, so the shield needs to be able to run on whatever page you're showing. Processing stays on your device.</li>
+    <li><strong>Storage:</strong> saves your settings, custom blurs and license status, as described above.</li>
+    <li><strong>Scripting:</strong> applies the shield to tabs that were already open when Veil was installed.</li>
+    <li><strong>Tabs:</strong> reads the current tab's address so the popup can show the site name and its custom blur count.</li>
+    <li><strong>Alarms:</strong> schedules the daily license re-check.</li>
+  </ul>
+
+  <h2>Your choices and deleting your data</h2>
+  <ul>
+    <li><strong>Custom blurs for a site:</strong> click <strong>Reset site</strong> in the popup.</li>
+    <li><strong>License data:</strong> click <strong>Remove</strong> under Veil Pro in the popup.</li>
+    <li><strong>Everything:</strong> uninstall Veil. Chrome deletes the extension's stored data when it's removed.</li>
+  </ul>
+  <p>Because we don't hold any of your data on our own servers, there's nothing for us to export or delete on our side. For data related to your purchase, contact Gumroad or reply to your receipt email.</p>
+
+  <h2>Children</h2>
+  <p>Veil is a productivity tool for professionals and isn't directed at children under 13. We don't knowingly collect information from children.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If Veil's data practices change, we'll update this page and its effective date before the change ships in a new version of the extension.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy or your data: <a href="mailto:adityanaitan.dev@gmail.com">adityanaitan.dev@gmail.com</a></p>
+
+  <footer>© 2026 Aditya Naitan · Veil: Screen-Share Privacy Shield</footer>
+</main>
+</body>
+</html>
